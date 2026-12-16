@@ -1,0 +1,9 @@
+{
+  "name": "devsecops-remediation-demo",
+  "version": "1.0.0",
+  "description": "Controlled vulnerability remediation test",
+  "private": true,
+  "dependencies": {
+    "lodash": "4.17.20"
+  }
+}
